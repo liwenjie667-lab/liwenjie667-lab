@@ -24,12 +24,11 @@ AI-native, scope-aware autonomous penetration-testing agent for authorized secur
 
 `AI Agents` · `LLM` · `Penetration Testing` · `Security Automation` · `Open Source`
 
-## Contact
+## Contact / 联系方式
 
-- GitHub: [@liwenjie667-lab](https://github.com/liwenjie667-lab)
-- Email: [liwenjie667@gmail.com](mailto:liwenjie667@gmail.com)
-- Project: [ScopePlane](https://github.com/liwenjie667-lab/scopeplane)
-
-<!-- CONTACT_EXTRA_START -->
-<!-- Additional contact channels (WeChat / Telegram / X / blog) can be added here. -->
-<!-- CONTACT_EXTRA_END -->
+- 飞机（Telegram）：[@liwenjie667](https://t.me/liwenjie667)
+- 推特（X）：[@liwenjiem](https://x.com/liwenjiem)
+- 抖音：[抖音主页](https://www.douyin.com/user/self?from_tab_name=main&showSubTab=video&showTab=post)
+- 邮箱：[liwenjie667@gmail.com](mailto:liwenjie667@gmail.com)
+- GitHub：[@liwenjie667-lab](https://github.com/liwenjie667-lab)
+- 项目：[ScopePlane](https://github.com/liwenjie667-lab/scopeplane)
